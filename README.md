@@ -29,4 +29,4 @@ I learn networking by designing, breaking and fixing a full company network for 
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+· y.inayat01@gmail.com
