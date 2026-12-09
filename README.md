@@ -5,7 +5,7 @@ London, UK · Currently studying for the **Cisco CCNA**
 
 I learn networking by designing, breaking and fixing a full company network for a fictional business, **NovaTech Solutions**, and writing small Python tools that help me explain and analyse what happens on the wire.
 
-📂 **Start here → [NovaTech Network Labs](https://github.com/Cyber-security20/novatech-network)**
+📂 **Start here → [NovaTech Network Labs](https://github.com/no-shut-engineer/novatech-network)**
 
 ---
 
@@ -19,8 +19,8 @@ I learn networking by designing, breaking and fixing a full company network for 
 
 | Project | What it shows |
 |---|---|
-| [NovaTech Network](https://github.com/Cyber-security20/novatech-network) | Cisco labs, troubleshooting tickets and a full two-site network design |
-| [Network Tools](https://github.com/Cyber-security20/network-tools) | Python tools (Scapy, ipaddress) that analyse packets, subnets and hosts on a network |
+| [NovaTech Network](https://github.com/no-shut-engineer/novatech-network) | Cisco labs, troubleshooting tickets and a full two-site network design |
+| [Network Tools](https://github.com/no-shut-engineer/network-tools) | Python tools (Scapy, ipaddress) that analyse packets, subnets and hosts on a network |
 
 ### 🎯 Currently
 
@@ -29,4 +29,4 @@ I learn networking by designing, breaking and fixing a full company network for 
 
 ### 📫 Contact
 
-· y.inayat01@gmail.com
+📧 y.inayat01@gmail.com
